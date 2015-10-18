@@ -1,6 +1,5 @@
-Hello. 
 
-Thanks for checking this out. This is a Java program to run on a computer with a webcam. TL;DR; its a home security system. 
+This is a Java program to run on a computer with a webcam. TL;DR; its a home security system. 
 
 Features:
 - Searches your network for a single IP address. If that device is on the network and is found the system will automatically switch into the DISARMED state. Otherwise the system is ARMED.
