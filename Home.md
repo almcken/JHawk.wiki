@@ -8,4 +8,3 @@ Features:
 - Will send you emails via Google Mail when the arm has been tripped. Must have Gmail account
 - Creates short (30 second) videos so they can be quickly uploaded via Dropbox (or your favorite file sharing program)
 - Cycles every week. Stores up to 7 days worth of videos. 
-- 
